@@ -1,0 +1,85 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Spotify Clone</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>🎵 Spotify Clone</h1>
+
+        <!-- Music Player -->
+        <div class="player">
+
+            <div class="album">🎧</div>
+
+            <h2 id="songTitle">No Song Selected</h2>
+            <p id="artistName">Choose a song to play</p>
+
+            <audio id="audioPlayer"></audio>
+
+            <div class="controls">
+                <button id="playBtn">▶ Play</button>
+                <button id="pauseBtn">⏸ Pause</button>
+            </div>
+
+        </div>
+
+        <!-- Song List -->
+        <h2 class="heading">Your Songs</h2>
+
+        <div id="songList">
+            Loading songs...
+        </div>
+
+        <!-- Upload Section -->
+        <div class="upload-section">
+
+            <h2>Upload Your Song</h2>
+
+            <form id="uploadForm">
+
+                <input
+                    type="text"
+                    name="title"
+                    placeholder="Song title"
+                    required
+                >
+
+                <input
+                    type="text"
+                    name="artist"
+                    placeholder="Artist name"
+                    required
+                >
+
+                <input
+                    type="file"
+                    name="song"
+                    accept=".mp3,audio/mpeg"
+                    required
+                >
+
+                <button type="submit">Upload Song</button>
+
+            </form>
+
+            <p id="uploadMessage"></p>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

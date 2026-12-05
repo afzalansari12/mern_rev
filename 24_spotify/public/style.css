@@ -1,0 +1,104 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #121212;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    width: 90%;
+    max-width: 800px;
+    margin: 40px auto;
+}
+
+h1 {
+    color: #1DB954;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.player {
+    background: #222;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.album {
+    font-size: 70px;
+    margin-bottom: 20px;
+}
+
+#songTitle {
+    margin-bottom: 10px;
+}
+
+#artistName {
+    color: #aaa;
+    margin-bottom: 25px;
+}
+
+button {
+    background: #1DB954;
+    color: black;
+    border: none;
+    padding: 12px 25px;
+    margin: 5px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #1ed760;
+}
+
+.heading {
+    margin: 35px 0 20px;
+}
+
+.song {
+    background: #222;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.song:hover {
+    background: #333;
+}
+
+.upload-section {
+    background: #222;
+    padding: 25px;
+    margin-top: 35px;
+    border-radius: 15px;
+}
+
+.upload-section h2 {
+    margin-bottom: 20px;
+}
+
+#uploadForm {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input {
+    padding: 12px;
+    border-radius: 6px;
+    border: none;
+}
+
+#uploadMessage {
+    margin-top: 15px;
+    color: #1DB954;
+}
