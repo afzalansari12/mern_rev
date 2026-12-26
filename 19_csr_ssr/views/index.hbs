@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{todo application}}</title>
+</head>
+<body>
+    Todo App 
+
+    <button id="btn">Get Todos</button>
+    <form action="/todos" method="POST">
+     <input type="text" name="name">
+     <button type="submit">submit</button>
+
+    </form>
+    <div id="tasks">
+        {{#each todos as |t|}}
+         <li>{{t}}</li>
+         {{/each}}
+    </div>
+
+    <script src="./script.js"></script>
+</body>
+</html>
